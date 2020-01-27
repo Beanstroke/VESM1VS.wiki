@@ -25,3 +25,6 @@ Er búinn að nota tinkercad núna síðustu daga. Var frekar týndur fyrst en m
 ![2020-01-16](https://user-images.githubusercontent.com/59689722/72522846-7d5fe180-3856-11ea-88a0-1a849f3f3c6a.png)
 svo stækkaði ég boltanna fyrir prentun
 
+
+![Annotation 2020-01-27 164550](https://user-images.githubusercontent.com/59689722/73194946-dff19100-4124-11ea-8565-0b0bad3c6223.png) 
+Eftir prentun.
